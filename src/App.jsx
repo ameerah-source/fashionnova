@@ -230,7 +230,7 @@ function App() {
           {item.name}
         </h2>
         <div className="flex gap-3 mt-2">
-          <p className="font-bold text-black">
+          <p className="font-bold text-red-500">
     {item.price}
           </p>
 
